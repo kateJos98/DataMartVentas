@@ -1,0 +1,4 @@
+fuente,registros,duplicados,celdas_nulas,fechas_invalidas,cantidades_faltantes,cantidades_cero,cantidades_negativas,precios_invalidos,costos_invalidos,costos_inconsistentes,descuentos_faltantes,descuentos_negativos,descuentos_excesivos,productos_sin_codigo,categorias_formato_diferente,categorias_inconsistentes,clientes_sin_id,ids_no_reconocidos
+ventas_tienda_fisica.csv,2515,15,45,0,0,0,8,0,0,8,20,0,8,0,15,0,20,0
+ventas_ecommerce.csv,1815,15,21,0,0,8,0,0,0,0,0,0,4,0,1815,0,15,0
+ventas_distribuidor.csv,1215,15,25,0,0,0,0,0,0,0,15,0,0,10,0,0,0,0

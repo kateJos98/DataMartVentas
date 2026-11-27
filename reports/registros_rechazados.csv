@@ -1,0 +1,17 @@
+fecha,id_venta,canal,id_producto,producto,categoria,id_cliente,segmento,id_sucursal,ciudad,cantidad,precio_unitario,descuento,costo_unitario,fuente,Canal,motivo_rechazo
+2026-07-22,T-00037,Tienda fisica,P007,Escritorio,Muebles,C-0152,Corporativo,S04,Ambato,-1,140.0,0.0,105.0,ventas_tienda_fisica.csv,,Cantidad invalida; Descuento mayor al valor de la linea
+2025-04-14,T-00567,Tienda fisica,P010,Reloj inteligente,Electronica,C-0028,Mayorista,S02,Guayaquil,-1,80.0,0.0,58.0,ventas_tienda_fisica.csv,,Cantidad invalida; Descuento mayor al valor de la linea
+2026-01-11,T-00862,Tienda fisica,P008,Zapatillas deportivas,Calzado,C-0278,Corporativo,S03,Cuenca,-1,55.0,8.25,36.0,ventas_tienda_fisica.csv,,Cantidad invalida; Descuento mayor al valor de la linea
+2026-08-09,T-00935,Tienda fisica,P007,Escritorio,Muebles,C-0202,Consumidor,S03,Cuenca,-1,140.0,84.0,105.0,ventas_tienda_fisica.csv,,Cantidad invalida; Descuento mayor al valor de la linea
+2025-03-29,T-01384,Tienda fisica,P005,Cafetera,Hogar,C-0287,Mayorista,S01,Quito,-1,62.0,0.0,44.0,ventas_tienda_fisica.csv,,Cantidad invalida; Descuento mayor al valor de la linea
+2025-04-29,T-02070,Tienda fisica,P008,Zapatillas deportivas,Calzado,C-0218,Mayorista,S02,Guayaquil,-1,55.0,0.0,36.0,ventas_tienda_fisica.csv,,Cantidad invalida; Descuento mayor al valor de la linea
+2025-06-24,T-02252,Tienda fisica,P005,Cafetera,Hogar,C-0245,Consumidor,S04,Ambato,-1,62.0,0.0,44.0,ventas_tienda_fisica.csv,,Cantidad invalida; Descuento mayor al valor de la linea
+2026-06-17,T-02434,Tienda fisica,P006,Silla de oficina,Muebles,C-0051,Mayorista,S04,Ambato,-1,95.0,0.0,70.0,ventas_tienda_fisica.csv,,Cantidad invalida; Descuento mayor al valor de la linea
+2026-07-07,W00419,Ecommerce,P003,Auriculares BT,Electronica,C-0296,Corporativo,WEB-CENTRAL,Cuenca,0,35.0,26.25,22.0,ventas_ecommerce.csv,,Cantidad invalida; Descuento mayor al valor de la linea
+2025-12-15,W00603,Ecommerce,P004,Licuadora 600W,Hogar,C-0166,Mayorista,WEB-CENTRAL,Quito,0,48.0,7.2,33.0,ventas_ecommerce.csv,,Cantidad invalida; Descuento mayor al valor de la linea
+2025-10-10,W00966,Ecommerce,P005,Cafetera,Hogar,C-0278,Corporativo,WEB-CENTRAL,Quito,0,62.0,0.0,44.0,ventas_ecommerce.csv,,Cantidad invalida
+2026-01-14,W00987,Ecommerce,P006,Silla de oficina,Muebles,C-0137,Corporativo,WEB-CENTRAL,Guayaquil,0,95.0,85.5,70.0,ventas_ecommerce.csv,,Cantidad invalida; Descuento mayor al valor de la linea
+2025-04-28,W01089,Ecommerce,P001,Laptop 14 pulgadas,Electronica,C-0089,Mayorista,WEB-CENTRAL,Quito,0,620.0,558.0,480.0,ventas_ecommerce.csv,,Cantidad invalida; Descuento mayor al valor de la linea
+2026-01-15,W01102,Ecommerce,P004,Licuadora 600W,Hogar,C-0282,Mayorista,WEB-CENTRAL,Guayaquil,0,48.0,0.0,33.0,ventas_ecommerce.csv,,Cantidad invalida
+2025-10-13,W01453,Ecommerce,P006,Silla de oficina,Muebles,C-0101,Mayorista,WEB-CENTRAL,Guayaquil,0,95.0,0.0,70.0,ventas_ecommerce.csv,,Cantidad invalida
+2025-06-15,W01508,Ecommerce,P003,Auriculares BT,Electronica,C-0026,Consumidor,WEB-CENTRAL,Cuenca,0,35.0,0.0,22.0,ventas_ecommerce.csv,,Cantidad invalida
